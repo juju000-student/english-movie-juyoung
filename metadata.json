@@ -1,0 +1,6 @@
+{
+  "name": "My Movie Expression Clip",
+  "description": "Turn everyday English expressions from movies into a 30-second animated clip with gentle English voice, synchronized subtitles, and an interactive quiz.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
